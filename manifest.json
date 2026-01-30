@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "OctopusExtension-SpotifySkipAd",
+  "version": "1.0.0",
+  "description": "Auto-reloads Spotify Web on ad detection and auto-plays afterwards",
+  "author": "Octopus",
+  "icons": {
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://open.spotify.com/*"
+      ],
+      "js": [
+        "src/content.js"
+      ],
+      "run_at": "document_end"
+    }
+  ],
+  "permissions": []
+}
