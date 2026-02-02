@@ -20,7 +20,7 @@ else {
 
     const interval = setInterval(() => {
       const pauseButton = document.querySelector('[data-testid="control-button-playpause"]');
-      if (pauseButton && pauseButton.getAttribute('aria-label') === 'Pause') {
+      if (pauseButton && !pauseButton.disabled && pauseButton.getAttribute('aria-label') === 'Pause') {
         console.log('[SpotifySkipAd] Playback active → Stopping auto-play');
         clearInterval(interval);
         return;
